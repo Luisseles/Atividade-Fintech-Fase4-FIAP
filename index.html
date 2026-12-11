@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GiroFácil | Dashboard</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fontes.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen bg-fundo font-sans text-tinta antialiased">
+
+  <!-- Menu lateral (computador) -->
+  <aside class="fixed inset-y-0 left-0 hidden w-60 overflow-y-auto bg-menu text-white lg:block">
+    <div class="flex h-[72px] items-center gap-3 border-b border-white/10 px-6"><img src="img/logo.svg" alt="" class="size-8"><span class="text-lg font-bold">GiroFácil</span></div>
+    <nav class="space-y-1 p-3 pt-5" aria-label="Menu principal"><p class="secao-menu">Menu principal</p><a href="#" class="item-menu item-ativo" aria-current="page"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v1a4 4 0 0 1-4 4H3"/></svg>Transações</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17M16 7h6v6"/></svg>Receitas</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 17-8.5-8.5-5 5L2 7M16 17h6v-6"/></svg>Despesas</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20v-8M12 20V4M18 20v-6"/></svg>Relatórios</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Contas</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Previsões</a><p class="secao-menu pt-5">Configurações</p><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Configurações</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg>Ajuda</a></nav>
+  </aside>
+
+  <!-- Menu do celular (sem JavaScript) -->
+  <details class="bg-menu text-white lg:hidden">
+    <summary class="flex cursor-pointer list-none items-center justify-between p-4 [&::-webkit-details-marker]:hidden">
+      <span class="flex items-center gap-3"><img src="img/logo.svg" alt="" class="size-8"><span class="text-lg font-bold">GiroFácil</span></span>
+      <span class="rounded-lg bg-white/10 p-2"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="sr-only">Abrir menu</span></span>
+    </summary>
+    <nav class="space-y-1 px-3 pb-4" aria-label="Menu do celular"><p class="secao-menu">Menu principal</p><a href="#" class="item-menu item-ativo" aria-current="page"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v1a4 4 0 0 1-4 4H3"/></svg>Transações</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17M16 7h6v6"/></svg>Receitas</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 17-8.5-8.5-5 5L2 7M16 17h6v-6"/></svg>Despesas</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20v-8M12 20V4M18 20v-6"/></svg>Relatórios</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Contas</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Previsões</a><p class="secao-menu pt-5">Configurações</p><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Configurações</a><a href="#" class="item-menu"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg>Ajuda</a></nav>
+  </details>
+
+  <div class="lg:pl-60">
+    <header class="flex min-h-[72px] flex-wrap items-center justify-between gap-3 border-b border-linha bg-white px-4 py-3 sm:px-8">
+      <div>
+        <h1 class="text-xl font-bold">Dashboard</h1>
+        <p class="legenda">Outubro 2026 · Visão Geral</p>
+      </div>
+      <div class="flex items-center gap-4 text-suave">
+        <label class="hidden items-center gap-2 md:flex"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="search" placeholder="Buscar..." aria-label="Buscar" class="w-24 text-sm outline-none placeholder:text-slate-400 focus:w-40"></label>
+        <button type="button" aria-label="Notificações" class="p-1"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></button>
+        <div class="flex items-center gap-2 border-l border-linha pl-4">
+          <img src="img/avatar.jpg" alt="Foto de Ana Oliveira" class="size-9 rounded-full object-cover">
+          <div class="hidden sm:block"><p class="text-[13px] font-semibold text-tinta">Ana Oliveira</p><p class="text-[11px]">Admin</p></div>
+          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-[1440px] space-y-6 p-4 sm:p-8">
+      <section aria-labelledby="indicadores">
+        <div class="mb-4 flex items-end justify-between gap-3">
+          <div><h2 id="indicadores" class="titulo">Indicadores Financeiros</h2><p class="legenda">Acumulado até hoje · Outubro 2026</p></div>
+          <button type="button" class="legenda flex items-center gap-1.5 whitespace-nowrap"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Out 2026<svg class="size-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        </div>
+        <div class="grid gap-4 md:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
+          <article class="caixa">
+            <div class="flex items-center justify-between gap-2"><h3 class="legenda">Receita Bruta</h3><span class="selo bg-emerald-50 text-verde-texto"><svg class="size-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17M16 7h6v6"/></svg>+12.4%</span></div>
+            <div class="mt-3 h-[3px] w-10 rounded-full bg-verde"></div>
+            <p class="numero">R$ 248.750</p>
+            <p class="legenda">Meta: R$ 280.000 · 88,8% atingido</p>
+            <div class="mt-3 h-1.5 rounded-full bg-verde w-4/5"></div>
+            <p class="mt-1 text-[11px] text-suave">vs. Set 2026: R$ 221.300</p>
+          </article>
+          <article class="caixa">
+            <div class="flex items-center justify-between gap-2"><h3 class="legenda">Custos Operacionais</h3><span class="selo bg-rose-50 text-vermelho"><svg class="size-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17M16 7h6v6"/></svg>+5.1%</span></div>
+            <div class="mt-3 h-[3px] w-10 rounded-full bg-vermelho"></div>
+            <p class="numero">R$ 134.920</p>
+            <p class="legenda">Limite: R$ 130.000 · 103,8% do orçamento</p>
+            <div class="mt-3 h-1.5 rounded-full bg-vermelho w-[87%]"></div>
+            <p class="mt-1 text-[11px] text-suave">vs. Set 2026: R$ 128.400</p>
+          </article>
+          <article class="rounded-xl bg-azul p-5 text-white shadow-lg shadow-blue-600/20">
+            <div class="flex items-center justify-between gap-2"><h3 class="text-xs text-blue-100">Lucro Líquido Real</h3><span class="selo bg-black/15"><svg class="size-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17M16 7h6v6"/></svg>+18.2%</span></div>
+            <div class="mt-3 h-[3px] w-10 rounded-full bg-blue-300"></div>
+            <p class="numero text-[34px]">R$ 113.830</p>
+            <p class="text-xs text-blue-100">Margem líquida: 45,8%</p>
+            <div class="mt-3 h-1.5 rounded-full bg-black/20"><div class="h-1.5 w-[67%] rounded-full bg-white"></div></div>
+            <p class="mt-1 text-[11px] text-blue-100">vs. Set 2026: R$ 96.290 · ↑ Excelente</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="grid items-start gap-6 xl:grid-cols-[minmax(0,1fr)_17rem]">
+        <section class="caixa" aria-labelledby="fluxo">
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div><h2 id="fluxo" class="titulo">Fluxo de Caixa Diário</h2><p class="legenda">Receitas vs. Despesas · Outubro 2026</p></div>
+            <div class="legenda flex flex-wrap items-center gap-4">
+              <span class="flex items-center gap-1.5"><i class="h-[3px] w-4 rounded bg-azul-botao"></i>Receitas</span>
+              <span class="flex items-center gap-1.5"><i class="h-[3px] w-4 rounded bg-vermelho"></i>Despesas</span>
+              <button type="button" class="flex items-center gap-1"><svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M4 20h16"/></svg>Exportar</button>
+            </div>
+          </div>
+
+          <div class="mt-5 flex gap-2 text-[10px] text-slate-400">
+            <div class="flex h-64 flex-col justify-between sm:h-80"><span>R$18k</span><span>R$15k</span><span>R$12k</span><span>R$9k</span><span>R$6k</span><span>R$3k</span><span>R$0</span></div>
+            <div class="min-w-0 flex-1">
+              <div class="relative h-64 sm:h-80">
+                <svg class="size-full" viewBox="170 150 1440 430" preserveAspectRatio="none" role="img" aria-label="Gráfico de linhas de receitas e despesas diárias de outubro de 2026">
+                  <g fill="none" stroke-width="2" stroke-linejoin="round">
+                    <path class="stroke-vermelho" vector-effect="non-scaling-stroke" d="M376 224 L380 502 C390 525 440 533 500 533 L1425 533"/>
+                    <path class="stroke-azul-botao" vector-effect="non-scaling-stroke" d="M375 220 L376 255 M380 497 C390 520 440 528 500 528 L1425 528"/>
+                    <path class="stroke-vermelho" vector-effect="non-scaling-stroke" d="M615 411 L792 365 L1022 426 L1315 350"/>
+                    <path class="stroke-azul-botao" vector-effect="non-scaling-stroke" d="M615 393 L792 342 L1022 409 L1315 325"/>
+                  </g>
+                  <path class="stroke-blue-300" vector-effect="non-scaling-stroke" stroke-width="2" d="M1230 185 L1222 575"/>
+                </svg>
+                <span class="absolute top-1 left-[73.6%] -translate-x-1/2 rounded bg-azul-botao px-2 py-0.5 text-[9px] font-bold text-white">HOJE</span>
+              </div>
+              <div class="mt-2 flex justify-between"><span>01</span><span>04</span><span>07</span><span>10</span><span>13</span><span>16</span><span>19</span><span>22</span><span>25</span><span>28</span><span>31</span></div>
+            </div>
+          </div>
+
+          <dl class="mt-6 grid gap-3 sm:grid-cols-3">
+            <div><dt class="text-[11px] text-slate-400">Maior Receita no Mês</dt><dd class="text-sm font-semibold text-verde-texto">R$ 16.840 · dia 18</dd></div>
+            <div class="sm:text-center"><dt class="text-[11px] text-slate-400">Maior Despesa no Mês</dt><dd class="text-sm font-semibold text-vermelho">R$ 9.230 · dia 07</dd></div>
+            <div class="sm:text-right"><dt class="text-[11px] text-slate-400">Saldo Projetado (31/10)</dt><dd class="text-sm font-semibold text-azul-botao">R$ 128.400</dd></div>
+          </dl>
+        </section>
+
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-1">
+          <section class="caixa" aria-labelledby="acoes">
+            <h2 id="acoes" class="titulo flex items-center gap-2"><svg class="size-4 text-azul-botao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>Ações Rápidas</h2>
+            <p class="mt-1 text-[11px] text-slate-400">Registre movimentações rapidamente</p>
+            <div class="mt-4 space-y-3">
+              <a href="#" class="acao bg-vermelho hover:bg-red-700"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg><span class="flex-1"><b class="block text-[13px] font-semibold">Registrar Despesa</b><small class="block text-[11px] text-red-100">Log Expense</small></span><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a href="#" class="acao bg-azul-botao hover:bg-blue-700"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg><span class="flex-1"><b class="block text-[13px] font-semibold">Registrar Receita</b><small class="block text-[11px] text-blue-100">Record Earnings</small></span><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a href="#" class="acao border border-linha text-tinta! hover:bg-fundo"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 2 4 4-4 4M3 11v-1a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v1a4 4 0 0 1-4 4H3"/></svg><span class="flex-1"><b class="block text-[13px] font-semibold">Nova Transferência</b><small class="block text-[11px] text-slate-400">Entre contas</small></span><svg class="size-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            </div>
+          </section>
+
+          <section class="caixa" aria-labelledby="ultimas">
+            <div class="flex items-center justify-between gap-2"><h2 id="ultimas" class="titulo">Últimas Transações</h2><a href="#" class="text-[11px] font-semibold whitespace-nowrap text-azul-botao">Ver todas →</a></div>
+            <ul class="divide-y divide-linha">
+              <li class="flex items-center gap-3 py-3">
+                <span class="rounded-lg p-2 bg-emerald-50 text-verde-texto"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7 7 17M17 17H7V7"/></svg></span>
+                <div class="min-w-0 flex-1"><p class="text-[13px] font-medium">Pagamento Cliente #0842</p><p class="text-[11px] text-slate-400">Hoje · 09:14</p></div>
+                <span class="text-[13px] font-semibold whitespace-nowrap text-verde-texto">+R$ 4.200</span>
+              </li>
+              <li class="flex items-center gap-3 py-3">
+                <span class="rounded-lg p-2 bg-rose-50 text-vermelho"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+                <div class="min-w-0 flex-1"><p class="text-[13px] font-medium">Fornecedor Logística</p></div>
+                <span class="text-[13px] font-semibold whitespace-nowrap text-vermelho">-R$ 1.850</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

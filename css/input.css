@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Identidade visual GiroFácil */
+@theme {
+  --font-sans: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  --color-fundo: #f8fafc;
+  --color-tinta: #1e293b;
+  --color-suave: #64748b;
+  --color-linha: #e9eef5;
+  --color-menu: #121b3b;
+  --color-menu-ativo: #24407f;
+  --color-azul: #0b4ee6;
+  --color-azul-botao: #2563eb;
+  --color-verde: #22b55c;
+  --color-verde-texto: #15803d;
+  --color-vermelho: #dc3f45;
+}
+
+@layer components {
+  .caixa { @apply rounded-xl border border-linha bg-white p-5; }
+  .titulo { @apply text-[15px] font-semibold text-tinta; }
+  .legenda { @apply text-xs text-suave; }
+  .secao-menu { @apply px-3 pb-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400; }
+  .item-menu { @apply flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm text-slate-200 hover:bg-white/10; }
+  .item-ativo { @apply bg-menu-ativo font-semibold text-white hover:bg-menu-ativo; }
+  .selo { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold; }
+  .numero { @apply mt-4 text-[28px] font-bold tracking-tight tabular-nums; }
+  .acao { @apply flex items-center gap-3 rounded-lg px-4 py-3 text-white; }
+  .icone { @apply size-[18px] shrink-0; }
+}
